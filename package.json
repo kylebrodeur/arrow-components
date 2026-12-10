@@ -1,0 +1,44 @@
+{
+  "name": "arrow-components",
+  "version": "1.0.0",
+  "private": false,
+  "type": "module",
+  "description": "The copy-ready Arrow.js pieces: the component contract, the host helpers, the story runtime, and the patterns that every Arrow project reinvents.",
+  "license": "MIT",
+  "keywords": [
+    "arrow-js",
+    "arrowjs",
+    "components",
+    "storybook"
+  ],
+  "exports": {
+    ".": "./src/index.ts",
+    "./contract": "./src/contract.ts",
+    "./host": "./src/host.ts",
+    "./stories": "./src/stories/define-stories.ts"
+  },
+  "files": [
+    "src/",
+    "README.md"
+  ],
+  "scripts": {
+    "check": "pnpm typecheck && pnpm check:guard && pnpm test",
+    "typecheck": "tsc --noEmit",
+    "check:guard": "node ../arrow-guard/guard/cli.mjs src",
+    "test": "vitest run"
+  },
+  "peerDependencies": {
+    "@arrow-js/core": "1.0.6"
+  },
+  "devDependencies": {
+    "@arrow-js/core": "1.0.6",
+    "@types/node": "22.15.30",
+    "happy-dom": "^20.0.0",
+    "typescript": "5.9.3",
+    "vitest": "4.1.7"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "packageManager": "pnpm@12.15.0"
+}
