@@ -18,6 +18,7 @@
     "./stories": "./src/stories/define-stories.ts"
   },
   "files": [
+    "LICENSE",
     "src/",
     "README.md"
   ],
