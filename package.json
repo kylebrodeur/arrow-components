@@ -1,6 +1,6 @@
 {
   "name": "arrow-components",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": false,
   "type": "module",
   "description": "The copy-ready Arrow.js pieces: the component contract, the host helpers, the story runtime, and the patterns that every Arrow project reinvents.",
@@ -15,7 +15,9 @@
     ".": "./src/index.ts",
     "./contract": "./src/contract.ts",
     "./host": "./src/host.ts",
-    "./stories": "./src/stories/define-stories.ts"
+    "./stories": "./src/stories/index.ts",
+    "./stories/module": "./src/stories/module.ts",
+    "./stories/define-stories": "./src/stories/define-stories.ts"
   },
   "files": [
     "LICENSE",
